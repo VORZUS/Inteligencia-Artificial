@@ -1,0 +1,26 @@
+{
+  "name": "jarvis-ai",
+  "version": "1.0.0",
+  "description": "JARVIS-like AI assistant with Blackbox AI integration for Windows 11 PC control",
+  "main": "jarvis.py",
+  "scripts": {
+    "start": "python jarvis.py",
+    "voice": "python jarvis.py --voice"
+  },
+  "requirements": [
+    "pyaudio",
+    "speechrecognition",
+    "pyttsx3",
+    "requests",
+    "pillow",
+    "keyboard",
+    "mouse",
+    "pyautogui",
+    "webbrowser",
+    "psutil",
+    "wmi",
+    "datetime"
+  ],
+  "author": "JARVIS AI",
+  "license": "MIT"
+}

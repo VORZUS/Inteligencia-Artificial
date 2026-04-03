@@ -1,0 +1,12 @@
+{
+  "name": "jarvis",
+  "wake_word": "jarvis",
+  "voice_enabled": true,
+  "voice_rate": 150,
+  "voice_volume": 1.0,
+  "theme": "dark",
+  "api_key": "",
+  "language": "es",
+  "mouse_speed": 1.0,
+  "hotkey": "ctrl+shift+j"
+}

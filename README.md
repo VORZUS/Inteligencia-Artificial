@@ -24,6 +24,12 @@ Empecé este proyecto desde cero para estudiar cómo convertir una instrucción 
 
 Los módulos separan voz, aplicaciones, teclado, ratón y utilidades del sistema. La integración con el proveedor de IA vive en `core/`; los comandos de escritorio están en `modules/`.
 
+## Captura de la interfaz
+
+Ventana Tkinter del prototipo, ejecutada en una copia de prueba en Linux. Para abrirla adelanté la inicialización del control de voz y desactivé los servicios de IA, voz y automatización de Windows. La imagen muestra el arranque de la interfaz, no valida esas integraciones.
+
+![Ventana de JARVIS al iniciar, con los accesos rápidos y el saludo del asistente](./docs/capturas/jarvis-interfaz-tkinter.png)
+
 ## Explorar el código
 
 - [Guía y ejemplos](./jarvis-ai/README.md)

@@ -17,13 +17,17 @@ class CommandParser:
         }
     
     def parse_youtube(self, text):
-        if 'youtube' in text.lower():
-            search = text.lower().replace('youtube', '').replace('busca', '').replace('reproduce', '').strip()
-            if search:
-                return ('search_youtube', search)
-            return ('open_youtube', None)
-        return None
-    
+        text = text.strip()
+        if not re.search(r"\byoutube\b", text, flags=re.IGNORECASE):
+            return None
+
+        search = re.sub(
+            r"^(?:abre|abrir|inicia|ejecuta|busca|reproduce)\s+",
+            "", text, count=1, flags=re.IGNORECASE,
+        )
+        search = re.sub(r"\b(?:en\s+)?youtube\b", "", search, count=1, flags=re.IGNORECASE).strip()
+        return ("search_youtube", search) if search else ("open_youtube", None)
+
     def parse_open_app(self, text):
         apps = {
             'youtube': 'youtube',

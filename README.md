@@ -38,3 +38,8 @@ Ventana Tkinter del prototipo, ejecutada en una copia de prueba en Linux. Para a
 - [Módulos de automatización](./jarvis-ai/modules/)
 
 Si lo pruebas, hazlo en una sesión de Windows de prueba: algunos comandos controlan el teclado y el ratón. No pongas claves en commits; conserva la configuración con credenciales solo en tu copia local. El modo de voz y el servicio conversacional requieren conexión.
+
+
+## Pruebas locales
+
+Desde `jarvis-ai/`, ejecuta `python -m unittest discover -s tests -v`. Las pruebas no requieren micrófono ni claves API. Verifican la interpretación de comandos y el orden de inicialización de la interfaz, no las integraciones de Windows.

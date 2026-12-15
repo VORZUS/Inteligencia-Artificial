@@ -26,10 +26,10 @@ class JarvisGUI:
         self.root.geometry("900x700")
         self.root.configure(bg='#1a1a2e')
         
+        self.voice_enabled = tk.BooleanVar(value=config.get("voice_enabled", True))
         self.setup_styles()
         self.create_widgets()
         
-        self.voice_enabled = tk.BooleanVar(value=config.get("voice_enabled", True))
         self.conversation_history = []
         
     def setup_styles(self):
